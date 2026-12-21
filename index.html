@@ -3,520 +3,497 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hanzalah Nadeem | Developer in Lahore</title>
-  <meta name="description" content="Hanzalah Nadeem is a first-year pre-engineering student at Forman Christian College, Lahore, and a developer. Projects include Loom Messenger, QuantaCompute and Ultron." />
-  <meta name="theme-color" content="#17261c" />
-  <meta property="og:title" content="Hanzalah Nadeem | Developer in Lahore" />
-  <meta property="og:description" content="Developer and programmer from Lahore. Loom Messenger, QuantaCompute, Ultron and more." />
+  <title>Hanzalah Nadeem, developer in Lahore</title>
+  <meta name="description" content="Hanzalah Nadeem is a first-year pre-engineering student at Forman Christian College, Lahore, who builds software: Loom Messenger with live Urdu-to-English call translation, the RACKZERO data center game, QuantaCompute and SolarDoc." />
+  <meta name="theme-color" content="#111c38" />
+  <meta property="og:title" content="Hanzalah Nadeem, developer in Lahore" />
+  <meta property="og:description" content="Loom Messenger, RACKZERO, QuantaCompute, SolarDoc and more." />
   <meta property="og:type" content="website" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e3ad24'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='17' font-weight='900' text-anchor='middle' fill='%2317261c'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111c38'/%3E%3Ctext x='16' y='22.5' font-family='Arial,sans-serif' font-size='16' font-weight='900' text-anchor='middle' fill='%23f0a93b'%3EHN%3C/text%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --forest: #17261c;
-      --forest-soft: #223528;
-      --lichen: #e4e9da;
-      --paper: #f3f5ec;
-      --muted: #52614c;
-      --muted-on-dark: #aebaa5;
-      --gold: #e3ad24;
-      --gold-line: #c18d12;
-      --brick: #a5402d;
-      --teal: #2e5b5a;
-      --khaki: #b8a468;
-      --focus: #17261c;
-      --sans: 'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --ink: #111c38;
+      --ink-2: #1a2950;
+      --lapis: #2747a8;
+      --kashi: #2bb3a6;
+      --kashi-text: #146a65;
+      --saffron: #f0a93b;
+      --page: #f2f4f7;
+      --card: #ffffff;
+      --rule: #cbd3e1;
+      --muted: #4a5675;
+      --muted-dark: #a9b4cf;
+      --focus: var(--lapis);
+      --sans: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --urdu: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Segoe UI', serif;
     }
-
     *, *::before, *::after { box-sizing: border-box; }
-
-    html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
+    html { -webkit-text-size-adjust: 100%; }
     @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-
     body {
       margin: 0;
-      background: var(--lichen);
-      color: var(--forest);
+      background: var(--page);
+      color: var(--ink);
       font-family: var(--sans);
       font-size: 1.0625rem;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
-
-    h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
+    h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
     ul, ol { padding: 0; list-style: none; }
-
     a { color: inherit; }
-    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
-    .on-dark { --focus: var(--gold); color: var(--lichen); }
-
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+    .dark { --focus: var(--saffron); background: var(--ink); color: #fff; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .skip {
       position: absolute; left: 1rem; top: -4rem; z-index: 10;
-      background: var(--gold); color: var(--forest);
-      padding: .6rem 1rem; font-weight: 700; border-radius: 6px;
+      background: var(--saffron); color: var(--ink); padding: .6rem 1rem; font-weight: 700; border-radius: 6px;
     }
     .skip:focus { top: 1rem; }
-
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-
-    /* Headline treatment: the family's width axis carries the personality */
-    .wide { font-stretch: 125%; font-weight: 800; letter-spacing: -0.015em; line-height: 1.02; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 40px); }
+    .ur { font-family: var(--urdu); direction: rtl; }
 
     .link {
-      text-decoration: underline;
-      text-decoration-thickness: 2px;
-      text-underline-offset: .22em;
-      text-decoration-color: var(--gold-line);
-      transition: background-color .15s ease, color .15s ease;
+      text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em;
+      text-decoration-color: var(--kashi);
     }
-    .on-dark .link { text-decoration-color: var(--gold); }
-    .link:hover { background: var(--gold); color: var(--forest); text-decoration-color: transparent; }
+    .link:hover { text-decoration-color: currentColor; }
 
     /* ---------- Hero ---------- */
-    .hero { position: relative; background: var(--forest); overflow: hidden; }
-    #topo {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      fill: none; stroke: rgba(228, 233, 218, .11); stroke-width: 1.4; pointer-events: none;
-    }
-    .hero .wrap {
-      position: relative;
-      min-height: min(92vh, 860px);
-      display: flex; flex-direction: column;
-    }
-    .nav {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 1rem 2rem; flex-wrap: wrap; padding: 1.5rem 0;
-    }
-    .mark { font-stretch: 125%; font-weight: 900; font-size: 1.35rem; text-decoration: none; color: var(--gold); letter-spacing: .02em; }
-    .nav ul { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; }
-    .nav a:not(.mark) { text-decoration: none; font-weight: 500; font-size: .98rem; padding: .15rem 0; border-bottom: 2px solid transparent; }
-    .nav a:not(.mark):hover { border-bottom-color: var(--gold); }
+    .hero .wrap { min-height: min(100vh, 920px); display: flex; flex-direction: column; }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.4rem 0; }
+    .mark { font-weight: 900; font-size: 1.15rem; text-decoration: none; letter-spacing: -.02em; }
+    .mark span { color: var(--saffron); }
+    .nav ul { display: flex; gap: .3rem 1.6rem; flex-wrap: wrap; justify-content: flex-end; }
+    .nav ul a { text-decoration: none; color: var(--muted-dark); font-weight: 500; }
+    .nav ul a:hover { color: #fff; }
 
-    .hero-body { margin-top: auto; padding: 4rem 0 4.5rem; }
+    .hero-body { margin: auto 0; padding: clamp(2.5rem, 7vh, 5rem) 0 clamp(3rem, 8vh, 5.5rem); }
+    .names { position: relative; }
     h1 {
-      font-size: clamp(3rem, 13.5vw, 9rem);
-      font-stretch: 125%; font-weight: 800;
-      line-height: .92; letter-spacing: -0.02em;
+      font-size: clamp(3.4rem, 12.4vw, 9.6rem);
+      font-weight: 800; letter-spacing: -.045em; line-height: .86;
     }
     h1 span { display: block; }
-    .lead { margin-top: 2.25rem; max-width: 36rem; font-size: clamp(1.1rem, 2.2vw, 1.35rem); line-height: 1.5; }
-    .cta { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1rem; margin-top: 2rem; }
+    .names .ur {
+      display: block; text-align: right;
+      font-size: clamp(2.2rem, 6.6vw, 5.4rem); line-height: 1.6; font-weight: 700;
+      color: var(--saffron);
+      margin-top: clamp(-1.6rem, -2.4vw, -.6rem);
+    }
+    @media (min-width: 880px) { .names .ur { margin-top: clamp(-9rem, -9.5vw, -6rem); margin-bottom: -1rem; } }
+
+    .intro { display: grid; gap: 2.5rem; margin-top: clamp(1.5rem, 4vw, 2.5rem); align-items: end; }
+    @media (min-width: 880px) { .intro { grid-template-columns: 1fr 1.05fr; gap: 4rem; } }
+    .lead { font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.45; max-width: 31rem; }
+    .lead + .lead { margin-top: 1rem; color: var(--muted-dark); font-size: 1.05rem; line-height: 1.55; }
+    .cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
     .btn {
       display: inline-block; text-decoration: none; font-weight: 700;
-      padding: .85rem 1.4rem; border-radius: 6px; border: 2px solid var(--gold);
-      transition: transform .15s ease, background-color .15s ease, color .15s ease;
+      padding: .8rem 1.3rem; border-radius: 999px; border: 2px solid var(--saffron);
     }
-    .btn-gold { background: var(--gold); color: var(--forest); }
-    .btn-line { background: transparent; color: var(--lichen); border-color: var(--lichen); }
-    .btn:hover { transform: translateY(-2px); }
-    .btn-line:hover { background: var(--lichen); color: var(--forest); }
-    .btn-gold:hover { background: #f0be42; }
-    .clock { margin-top: 1.75rem; font-size: .95rem; color: var(--muted-on-dark); }
+    .btn-solid { background: var(--saffron); color: var(--ink); }
+    .btn-solid:hover { background: #f7c06a; border-color: #f7c06a; }
+    .btn-ghost { color: #fff; border-color: rgba(255,255,255,.4); }
+    .btn-ghost:hover { border-color: #fff; }
+
+    .call {
+      background: var(--ink-2); border-radius: 18px; padding: 1.2rem 1.4rem 1.5rem;
+      border: 1px solid rgba(255,255,255,.08);
+    }
+    .call-head { display: flex; align-items: center; gap: .6rem; font-size: .9rem; color: var(--muted-dark); }
+    .live { width: .55rem; height: .55rem; border-radius: 50%; background: var(--kashi); box-shadow: 0 0 0 4px rgba(43,179,166,.18); }
+    .call-body { margin-top: .9rem; min-height: 7.4rem; display: flex; flex-direction: column; justify-content: flex-end; }
+    .call-body .ur { font-size: clamp(1.35rem, 2.6vw, 1.7rem); line-height: 2.15; min-height: 3.6rem; }
+    .call-body .en {
+      font-size: clamp(1.25rem, 2.3vw, 1.55rem); font-weight: 700; color: var(--saffron); line-height: 1.3;
+      min-height: 2.1rem; transition: opacity .35s ease;
+    }
+    .call-body .en.wait { opacity: 0; }
+    .call-foot { margin-top: 1rem; padding-top: .9rem; border-top: 1px solid rgba(255,255,255,.1); font-size: .92rem; color: var(--muted-dark); }
+    .call-foot a { color: #fff; }
 
     /* ---------- Sections ---------- */
-    .sec { padding: clamp(4rem, 9vw, 7rem) 0; }
-    h2 { font-size: clamp(2rem, 5vw, 3.5rem); font-stretch: 125%; font-weight: 800; letter-spacing: -0.015em; line-height: 1.02; margin-bottom: 2.5rem; }
-    h3 { font-weight: 800; font-stretch: 112%; font-size: 1.35rem; line-height: 1.15; }
-    .sub { margin: 4rem 0 1.5rem; }
+    .sec { padding: clamp(4.5rem, 10vw, 8rem) 0; }
+    .sec + .sec { padding-top: 0; }
+    h2 { font-size: clamp(2.3rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.035em; line-height: 1; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+    h3 { font-size: clamp(1.9rem, 3.8vw, 2.9rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.02; }
+    .what { font-size: 1.15rem; font-weight: 600; margin-top: .55rem; }
+    .body p + p { margin-top: 1rem; }
+    .body { margin-top: 1.4rem; max-width: 36rem; }
+    .stack { margin-top: 1.4rem; color: var(--muted); font-size: .97rem; }
+    .go { margin-top: 1.1rem; font-weight: 700; }
 
-    .panel { border-radius: 10px; padding: clamp(1.5rem, 4vw, 3rem); }
-    .panel h3 { font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.02; letter-spacing: -0.01em; margin-bottom: .9rem; }
-    .panel p { max-width: 60ch; }
-    .panel .kind { font-weight: 600; margin-bottom: 1rem; }
-    .panel .stack { margin-top: 1.25rem; font-size: .95rem; font-weight: 500; }
-    .panel .go { margin-top: 1.5rem; }
-    .panel .go a { font-weight: 700; }
+    .project { display: grid; gap: 2.5rem; padding: clamp(2.5rem, 5vw, 4rem) 0; border-top: 2px solid var(--ink); }
+    @media (min-width: 900px) { .project { grid-template-columns: 1fr 1fr; gap: 4.5rem; align-items: start; } }
 
-    /* Loom */
-    .loom { background: var(--forest); color: var(--lichen); --focus: var(--gold); }
-    .loom-top { display: grid; gap: 2.5rem; }
-    @media (min-width: 900px) { .loom-top { grid-template-columns: 1.15fr .85fr; align-items: start; gap: 3.5rem; } }
-    .loom .kind { color: var(--gold); }
-    .call { background: var(--forest-soft); border-radius: 10px; padding: 1.25rem 1.35rem 1.4rem; }
-    .call figcaption { font-size: .85rem; color: var(--muted-on-dark); margin-bottom: 1rem; }
-    .call .who { display: block; font-size: .8rem; font-weight: 600; color: var(--muted-on-dark); margin-bottom: .15rem; }
-    .call .line + .line { margin-top: 1.1rem; padding-top: 1.1rem; border-top: 1px dashed rgba(228, 233, 218, .3); }
-    .call .ur {
-      font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Segoe UI', serif;
-      font-weight: 500; font-size: 1.35rem; line-height: 2.1; color: var(--lichen);
+    /* Loom pipeline: a real sequence, so it is numbered */
+    .pipe { counter-reset: step; position: relative; }
+    .pipe li { counter-increment: step; position: relative; padding: 0 0 1.6rem 3.2rem; }
+    .pipe li:last-child { padding-bottom: 0; }
+    .pipe li::before {
+      content: counter(step); position: absolute; left: 0; top: -.1rem;
+      width: 2.1rem; height: 2.1rem; border-radius: 50%; display: grid; place-items: center;
+      background: var(--ink); color: #fff; font-weight: 800; font-size: .95rem;
     }
-    .call .en { font-size: 1.35rem; font-weight: 700; color: var(--gold); line-height: 1.3; }
-
-    .loom h4 { margin: 3rem 0 1.25rem; font-size: 1.1rem; font-weight: 800; font-stretch: 112%; }
-    .steps { counter-reset: step; display: grid; gap: 1.5rem; }
-    @media (min-width: 900px) { .steps { grid-template-columns: repeat(4, 1fr); gap: 1.75rem; } }
-    .steps li { counter-increment: step; position: relative; padding-left: 3.1rem; }
-    @media (min-width: 900px) { .steps li { padding-left: 0; padding-top: 3.1rem; } }
-    .steps li::before {
-      content: counter(step);
-      position: absolute; left: 0; top: 0;
-      width: 2.2rem; height: 2.2rem; border-radius: 50%;
-      background: var(--gold); color: var(--forest);
-      display: grid; place-items: center; font-weight: 800;
+    .pipe li:not(:last-child)::after {
+      content: ""; position: absolute; left: 1.02rem; top: 2.2rem; bottom: .2rem; width: 2px; background: var(--rule);
     }
-    @media (min-width: 900px) {
-      .steps li:not(:last-child)::after {
-        content: ""; position: absolute; top: 1.05rem; left: 2.8rem; right: -1.4rem;
-        height: 2px; background: rgba(227, 173, 36, .55);
-      }
+    .pipe strong { display: block; font-size: 1.1rem; }
+    .pipe span { color: var(--muted); display: block; }
+    .pipe-note { margin-top: 1.8rem; padding: 1rem 1.2rem; background: var(--card); border-radius: 12px; color: var(--muted); }
+
+    /* RACKZERO: facts mounted as rack units */
+    .rz { background: var(--ink); color: #fff; border-radius: 22px; padding: clamp(2rem, 5vw, 3.5rem); margin: clamp(2.5rem, 5vw, 4rem) 0; --focus: var(--saffron); }
+    .rz .project { border-top: 0; padding: 0; }
+    .rz .stack { color: var(--muted-dark); }
+    .rz .what { color: var(--saffron); }
+    .rack { background: #0a1228; border-radius: 10px; padding: 10px 26px; position: relative; }
+    .rack::before, .rack::after {
+      content: ""; position: absolute; top: 10px; bottom: 10px; width: 10px;
+      background: repeating-linear-gradient(to bottom, transparent 0 10px, #2c3a63 10px 13px, transparent 13px 18px);
     }
-    .steps strong { display: block; font-weight: 800; font-size: 1.05rem; margin-bottom: .2rem; }
-    .steps span { color: var(--muted-on-dark); font-size: .98rem; line-height: 1.5; display: block; }
-    .loom .note { margin-top: 2rem; color: var(--muted-on-dark); max-width: 60ch; }
+    .rack::before { left: 8px; }
+    .rack::after { right: 8px; }
+    .rack li {
+      display: grid; grid-template-columns: auto 1fr; gap: .9rem; align-items: center;
+      background: linear-gradient(#22325e, #1c2a52); border: 1px solid #2f4174; border-radius: 4px;
+      padding: .7rem 1rem; font-size: .98rem; line-height: 1.4;
+    }
+    .rack li + li { margin-top: 6px; }
+    .led { width: .5rem; height: .5rem; border-radius: 50%; background: var(--kashi); box-shadow: 0 0 8px rgba(43,179,166,.9); }
+    .led.amber { background: var(--saffron); box-shadow: 0 0 8px rgba(240,169,59,.9); }
+    .rack .rz-start { font-weight: 700; }
 
-    .pair { margin-top: 1.5rem; }
-    .quanta { background: var(--paper); border: 2px solid var(--forest); }
+    /* QuantaCompute flow */
+    .flow { display: grid; gap: .6rem; }
+    .flow li { background: var(--card); border-radius: 12px; padding: 1rem 1.2rem; border: 1px solid var(--rule); }
+    .flow li strong { display: block; }
+    .flow li span { color: var(--muted); font-size: .97rem; }
+    .flow li.escrow { border: 2px solid var(--lapis); }
+    .flow .arrow { justify-self: center; width: 2px; height: 1.1rem; background: var(--rule); padding: 0; border: 0; border-radius: 0; }
 
-    .more { display: grid; gap: 2.25rem 3rem; }
-    @media (min-width: 760px) { .more { grid-template-columns: 1fr 1fr; } }
-    .more h4 { font-size: 1.2rem; font-weight: 800; font-stretch: 110%; line-height: 1.2; overflow-wrap: anywhere; }
-    .more .stack { color: var(--muted); font-size: .92rem; font-weight: 500; margin: .15rem 0 .4rem; }
-    .more .desc { max-width: 52ch; }
-    .more .go { margin-top: .4rem; font-weight: 600; font-size: .98rem; }
-    .allrepos { margin-top: 3rem; font-weight: 700; }
+    /* SolarDoc questions */
+    .tag { display: inline-block; margin-left: .6rem; vertical-align: middle; font-size: .9rem; font-weight: 600; letter-spacing: 0; padding: .2rem .65rem; border-radius: 999px; background: #fde9c6; color: #6b4500; }
+    .qs li { padding: 1rem 0; border-bottom: 1px solid var(--rule); display: grid; gap: .1rem; }
+    .qs li:first-child { padding-top: 0; }
+    .qs .ur { font-size: 1.3rem; line-height: 2.1; text-align: right; color: var(--kashi-text); }
+    .qs .en { font-weight: 700; font-size: 1.1rem; }
+
+    /* Security note */
+    .sec-note { display: grid; gap: 1.5rem; background: var(--card); border-radius: 18px; padding: clamp(1.75rem, 4vw, 2.75rem); border-left: 6px solid var(--saffron); }
+    @media (min-width: 900px) { .sec-note { grid-template-columns: 1fr 1.4fr; gap: 4rem; } }
+    .sec-note h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+    .sec-note p { max-width: 38rem; }
+    .sec-note p + p { margin-top: .9rem; color: var(--muted); }
+
+    /* Smaller builds */
+    .small-head { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: clamp(4rem, 8vw, 6rem) 0 1.5rem; }
+    .builds { border-top: 2px solid var(--ink); }
+    .builds li { display: grid; gap: .2rem 2rem; padding: 1.3rem 0; border-bottom: 1px solid var(--rule); }
+    @media (min-width: 820px) { .builds li { grid-template-columns: 15rem 1fr 13rem; align-items: baseline; } }
+    .builds strong { font-size: 1.15rem; }
+    .builds .s { color: var(--muted); font-size: .95rem; }
+    @media (min-width: 820px) { .builds .s { text-align: right; } }
+    .all { margin-top: 2rem; font-weight: 700; }
 
     /* About */
     .about { display: grid; gap: 3rem; }
-    @media (min-width: 900px) { .about { grid-template-columns: 1.35fr 1fr; gap: 5rem; align-items: start; } }
-    .about .text p { max-width: 58ch; }
-    .about .text p + p { margin-top: 1.25rem; }
-    .about .big { font-size: clamp(1.35rem, 2.6vw, 1.8rem); line-height: 1.35; font-weight: 600; }
-    .facts { background: var(--paper); border-radius: 10px; padding: 1.75rem; display: grid; gap: 1.25rem; }
-    .facts dt { font-weight: 800; font-size: .95rem; }
-    .facts dd { color: var(--muted); }
+    @media (min-width: 900px) { .about { grid-template-columns: 1.3fr 1fr; gap: 5rem; } }
+    .about .body { margin-top: 0; }
+    .facts div { padding: .85rem 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; }
+    .facts div:first-child { border-top: 2px solid var(--ink); }
+    .facts dt { color: var(--muted); }
+    .facts dd { font-weight: 600; }
 
-    /* Skills */
-    .skills-wrap { background: var(--paper); }
-    .skills { display: grid; gap: 2.25rem 3rem; }
-    @media (min-width: 700px) { .skills { grid-template-columns: repeat(2, 1fr); } }
-    @media (min-width: 1000px) { .skills { grid-template-columns: repeat(3, 1fr); } }
-    .skills h3 { margin-bottom: .45rem; }
-    .skills p { color: var(--muted); max-width: 44ch; }
+    .skills { display: grid; gap: 1.8rem 3rem; margin-top: clamp(3.5rem, 7vw, 5rem); }
+    @media (min-width: 720px) { .skills { grid-template-columns: repeat(3, 1fr); } }
+    .skills h3 { font-size: 1.15rem; letter-spacing: -.01em; margin-bottom: .35rem; }
+    .skills p { color: var(--muted); }
 
-    /* Beyond code */
-    .patches { display: flex; flex-wrap: wrap; gap: 1.75rem 2.25rem; margin: 0 0 1rem; }
-    .patch {
-      --bg: var(--gold); --fg: var(--forest); --r: 0deg;
-      width: clamp(150px, 42vw, 200px); aspect-ratio: 1; border-radius: 50%;
-      background: var(--bg); color: var(--fg);
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      text-align: center; padding: 1.7rem; position: relative;
-      transform: rotate(var(--r));
-      box-shadow: 0 3px 0 rgba(23, 38, 28, .25);
-    }
-    .patch::before { content: ""; position: absolute; inset: 9px; border-radius: 50%; border: 2px dashed currentColor; opacity: .55; }
-    .patch strong { font-weight: 800; font-stretch: 112%; font-size: 1.08rem; line-height: 1.1; }
-    .patch span { font-size: .85rem; line-height: 1.25; margin-top: .4rem; }
-    .patch.gold { --bg: var(--gold); --fg: var(--forest); --r: -5deg; }
-    .patch.forest { --bg: var(--forest); --fg: var(--lichen); --r: 4deg; }
-    .patch.brick { --bg: var(--brick); --fg: var(--lichen); --r: -3deg; }
-    .patch.teal { --bg: var(--teal); --fg: var(--lichen); --r: 5deg; }
-
-    .two { display: grid; gap: 2.5rem 4rem; }
-    @media (min-width: 800px) { .two { grid-template-columns: 1fr 1fr; } }
-    .plain li + li { margin-top: .9rem; }
-    .plain b { font-weight: 800; display: block; }
-    .plain small { color: var(--muted); font-size: .95rem; }
-    .two p { max-width: 52ch; }
-    .two h3 { margin-bottom: .6rem; }
+    .honors { margin-top: clamp(3.5rem, 7vw, 5rem); display: grid; gap: 2rem 3rem; }
+    @media (min-width: 720px) { .honors { grid-template-columns: 1fr 1fr; } }
+    .honors h3 { font-size: 1.15rem; letter-spacing: -.01em; margin-bottom: .6rem; }
+    .honors li { padding: .35rem 0; }
+    .honors li span { color: var(--muted); }
 
     /* Contact */
-    .contact { background: var(--forest); }
-    .contact h2 { margin-bottom: 1.5rem; }
-    .contact .ask { max-width: 40rem; margin-bottom: 2rem; font-size: 1.15rem; }
-    .email {
-      display: inline-block; color: var(--gold); text-decoration: none;
-      font-weight: 700; font-size: clamp(1.2rem, 5.2vw, 3.6rem); line-height: 1.15;
-      overflow-wrap: anywhere; border-bottom: 3px solid var(--gold);
+    .contact { padding-top: clamp(4.5rem, 10vw, 8rem); padding-bottom: 2.5rem; }
+    .contact h2 { margin-bottom: 1.2rem; }
+    .contact .lead { color: var(--muted-dark); max-width: 34rem; font-size: 1.15rem; }
+    .mail {
+      display: inline-block; margin-top: 2rem; font-weight: 800; letter-spacing: -.03em;
+      font-size: clamp(1.5rem, 5.2vw, 3.6rem); text-decoration: none; overflow-wrap: anywhere;
+      border-bottom: 4px solid var(--saffron); line-height: 1.15;
     }
-    .email:hover { background: var(--gold); color: var(--forest); }
-    .details { display: grid; gap: 1.5rem 3rem; margin-top: 3rem; }
-    @media (min-width: 760px) { .details { grid-template-columns: repeat(3, auto); justify-content: start; } }
-    .details dt { font-size: .9rem; color: var(--muted-on-dark); font-weight: 600; }
-    .details dd { font-weight: 600; font-size: 1.1rem; }
-    footer { background: var(--forest); color: var(--muted-on-dark); padding: 0 0 2.5rem; font-size: .92rem; }
-    footer .wrap { padding-top: 1.75rem; border-top: 1px solid rgba(228, 233, 218, .18); }
-
-    @media (prefers-reduced-motion: reduce) {
-      * { transition: none !important; }
-    }
+    .mail:hover { color: var(--saffron); }
+    .reach { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin-top: 3rem; }
+    .reach dt { color: var(--muted-dark); font-size: .92rem; }
+    .reach dd { font-weight: 600; }
+    footer { margin-top: clamp(4rem, 8vw, 6rem); padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.12); color: var(--muted-dark); font-size: .92rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="hero on-dark" id="top">
-    <svg id="topo" viewBox="0 0 1000 680" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false"></svg>
+  <header class="hero dark" id="top">
     <div class="wrap">
       <nav class="nav" aria-label="Main">
-        <a class="mark" href="#top" aria-label="Back to top">RHN</a>
+        <a class="mark" href="#top">Hanzalah<span>.</span></a>
         <ul>
           <li><a href="#work">Work</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#beyond">Beyond code</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
       <div class="hero-body">
-        <h1><span>Hanzalah</span><span>Nadeem</span></h1>
-        <p class="lead">I'm a developer and programmer in my first year of pre-engineering at Forman Christian College, Lahore. I build web apps, mobile apps and desktop software. One of them translates Urdu calls into English while people are still talking.</p>
-        <p class="cta">
-          <a class="btn btn-gold" href="mailto:ranahanzalahn@gmail.com">Email me</a>
-          <a class="btn btn-line" href="https://github.com/ranahanzalahn" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="link" href="#work">See my work</a>
-        </p>
-        <p class="clock" id="clock-line" hidden>Local time in Lahore: <time id="clock"></time></p>
+        <div class="names">
+          <h1><span>Hanzalah</span><span>Nadeem</span></h1>
+          <span class="ur" lang="ur" aria-hidden="true">حنظلہ ندیم</span>
+        </div>
+
+        <div class="intro">
+          <div>
+            <p class="lead">I'm a first-year pre-engineering student in Lahore, and I build software: a messenger that translates calls, a data center game, a solar system checker.</p>
+            <p class="lead">I write mostly Python and TypeScript, and pick up whatever a project needs.</p>
+            <div class="cta">
+              <a class="btn btn-solid" href="mailto:ranahanzalahn@gmail.com">Email me</a>
+              <a class="btn btn-ghost" href="https://github.com/ranahanzalahn" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+
+          <figure class="call" aria-labelledby="call-cap">
+            <div class="call-head"><span class="live" aria-hidden="true"></span><span id="call-cap">A Loom call, Urdu to English</span></div>
+            <p class="sr">Example: someone says "السلام علیکم، آپ کیسے ہیں؟" in Urdu, and the other person reads "Hello, how are you?"</p>
+            <div class="call-body" aria-hidden="true">
+              <p class="ur" lang="ur" id="call-ur">السلام علیکم، آپ کیسے ہیں؟</p>
+              <p class="en" id="call-en">Hello, how are you?</p>
+            </div>
+            <figcaption class="call-foot">This is what Loom does while people talk. <a class="link" href="#loom">How it works</a></figcaption>
+          </figure>
+        </div>
       </div>
     </div>
   </header>
 
   <main id="main">
-
-    <!-- WORK -->
     <section class="sec" id="work" aria-labelledby="work-h">
       <div class="wrap">
-        <h2 id="work-h">Things I've built</h2>
+        <h2 id="work-h">Work</h2>
 
-        <article class="panel loom">
-          <div class="loom-top">
-            <div>
-              <h3>Loom Messenger</h3>
-              <p class="kind">A messenger app built with Flutter and Dart.</p>
-              <p>Loom does what a messenger does, and it also translates calls on its own. I built a live Urdu-to-English translation pipeline into its voice and video calls, so someone speaking Urdu can be understood by someone who only speaks English.</p>
-              <p class="go"><a class="link" href="https://shopbolt.pk" target="_blank" rel="noopener noreferrer">Open Loom at shopbolt.pk</a></p>
+        <!-- Loom -->
+        <article class="project" id="loom">
+          <div>
+            <h3>Loom Messenger</h3>
+            <p class="what">A messenger that translates voice and video calls as they happen.</p>
+            <div class="body">
+              <p>Loom does messages and calls like any messenger. On a call, someone can speak Urdu and the other person gets English a moment later, without either of them pressing anything.</p>
+              <p>A translation that arrives after the sentence has moved on is useless, so I built every step around speed.</p>
             </div>
-            <figure class="call">
-              <figcaption>An example of what the translation does on a call</figcaption>
-              <div class="line">
-                <span class="who">Heard in Urdu</span>
-                <p class="ur" lang="ur" dir="rtl">السلام علیکم، آپ کیسے ہیں؟</p>
-              </div>
-              <div class="line">
-                <span class="who">Translated into English</span>
-                <p class="en">Hello, how are you?</p>
-              </div>
-            </figure>
+            <p class="stack">Flutter and Dart, Deepgram Nova-3, Groq with Llama 3.1</p>
+            <p class="go"><a class="link" href="https://shopbolt.pk" target="_blank" rel="noopener noreferrer">Open Loom at shopbolt.pk</a></p>
           </div>
-
-          <h4>How the translation works</h4>
-          <ol class="steps">
-            <li><strong>Capture</strong><span>The audio from the call is picked up as someone speaks.</span></li>
-            <li><strong>Transcribe</strong><span>Deepgram Nova-3 turns the Urdu speech into text.</span></li>
-            <li><strong>Translate</strong><span>Groq, running Llama 3.1, translates the text into English. I used it for its low latency.</span></li>
-            <li><strong>Deliver</strong><span>The English translation reaches the other person while the call is still going.</span></li>
-          </ol>
-          <p class="note">On a live call a late translation is no use, so the whole pipeline is built around keeping each step fast.</p>
+          <div>
+            <ol class="pipe" aria-label="How a translated call works">
+              <li><strong>Capture</strong><span>The call audio is picked up as the person speaks.</span></li>
+              <li><strong>Transcribe</strong><span>Deepgram Nova-3 turns the Urdu speech into text.</span></li>
+              <li><strong>Translate</strong><span>Llama 3.1 on Groq translates it into English. I chose Groq for its low latency.</span></li>
+              <li><strong>Deliver</strong><span>The English text reaches the other person while the call goes on.</span></li>
+            </ol>
+          </div>
         </article>
 
-        <div class="pair">
-          <article class="panel quanta">
+        <!-- RACKZERO -->
+        <article class="rz" id="rackzero">
+          <div class="project">
+            <div>
+              <h3>RACKZERO</h3>
+              <p class="what">A first-person data center tycoon that runs in the browser.</p>
+              <div class="body">
+                <p>You start broke in a dusty back room and try to grow into a warehouse full of racks by running AI jobs for clients. The breaker trips if you overload the circuit, dust builds up, machines overheat, and the rent is due every week.</p>
+                <p>Every port is a real socket in the room, and you run each cable by hand. Your whole data center is saved to your account, down to the dust on each machine.</p>
+              </div>
+              <p class="stack">Three.js, Vite, Node.js and PostgreSQL. About 12,600 lines of game code, with 20 test suites. Plays on desktop and on phones.</p>
+              <p class="go">The code is private for now. <a class="link" href="mailto:ranahanzalahn@gmail.com?subject=RACKZERO">Email me for a playable build.</a></p>
+            </div>
+            <ul class="rack" aria-label="What a game of RACKZERO looks like">
+              <li class="rz-start"><span class="led amber" aria-hidden="true"></span>Day one: a potato PC, $250, one 15 A circuit and a weekly lease</li>
+              <li><span class="led" aria-hidden="true"></span>Inference contracts with uptime and latency targets</li>
+              <li><span class="led" aria-hidden="true"></span>Training runs with checkpoints that roll back when the power cuts</li>
+              <li><span class="led" aria-hidden="true"></span>Rush jobs that pay double and punish missed deadlines</li>
+              <li><span class="led" aria-hidden="true"></span>Cat5e, Cat6 and fiber, plugged in socket by socket</li>
+              <li><span class="led" aria-hidden="true"></span>Thermal scanner, dust blower and a backup generator</li>
+              <li><span class="led" aria-hidden="true"></span>Clients from hobbyists up to frontier AI labs</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- QuantaCompute -->
+        <article class="project" id="quanta">
+          <div>
             <h3>QuantaCompute</h3>
-            <p class="kind">A distributed computing platform.</p>
-            <p>It has an Express backend, a React web interface, desktop tools for the providers who supply the computing power, and escrow logic written as a Solidity smart contract.</p>
-            <p class="stack">Express, React, Solidity</p>
+            <p class="what">A marketplace for spare computing power.</p>
+            <div class="body">
+              <p>People with idle machines rent them out, and people who need computing power pay to use them. A smart contract holds the payment in escrow until the work is done, so neither side has to trust the other.</p>
+            </div>
+            <p class="stack">Express, React, Solidity, and desktop tools for providers</p>
             <p class="go"><a class="link" href="https://quantacompute.vercel.app" target="_blank" rel="noopener noreferrer">Open quantacompute.vercel.app</a></p>
-          </article>
-        </div>
+          </div>
+          <ol class="flow" aria-label="How a QuantaCompute job is paid for">
+            <li><strong>Someone needs computing power</strong><span>They send a job and the payment.</span></li>
+            <li class="arrow" aria-hidden="true"></li>
+            <li class="escrow"><strong>The escrow contract holds the money</strong><span>Written in Solidity, it releases payment only when the job is done.</span></li>
+            <li class="arrow" aria-hidden="true"></li>
+            <li><strong>A provider's machine runs the job</strong><span>Providers connect their machines with a desktop tool and get paid.</span></li>
+          </ol>
+        </article>
 
-        <h3 class="sub">More projects</h3>
-        <div class="more">
-          <article>
-            <h4>Ultron</h4>
-            <p class="stack">Python, MediaPipe</p>
-            <p class="desc">Real-time hand tracking and gesture recognition, drawn over the screen as a desktop HUD.</p>
-          </article>
-          <article>
-            <h4>Real Estate CRM</h4>
-            <p class="stack">Python, CustomTkinter</p>
-            <p class="desc">A desktop app for managing properties, clients and deals in one organized place.</p>
-            <p class="go"><a class="link" href="https://github.com/ranahanzalahn/real-estate-crm" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
-          </article>
-          <article>
-            <h4>Hostel Management Software</h4>
-            <p class="stack">Python, CustomTkinter, ttkbootstrap</p>
-            <p class="desc">Handles student management, room allocation, fee tracking and complaints for a hostel.</p>
-            <p class="go"><a class="link" href="https://github.com/ranahanzalahn/hostel-management-software" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
-          </article>
-          <article>
-            <h4>Arduino and ESP32 builds</h4>
-            <p class="stack">C, C++</p>
-            <p class="desc">Microcontroller and hardware experiments.</p>
-          </article>
-        </div>
+        <!-- SolarDoc -->
+        <article class="project" id="solardoc">
+          <div>
+            <h3>SolarDoc <span class="tag">In progress</span></h3>
+            <p class="what">A doctor for home solar systems in Pakistan.</p>
+            <div class="body">
+              <p>Rooftop solar in Pakistan has grown fast, but most owners can't tell when their panels are dusty, their battery is being damaged or their settings are wrong. Since net billing replaced net metering in 2026, using your own power at the right time matters more than ever.</p>
+              <p>SolarDoc reads data from any inverter brand and answers three questions, in Urdu or English.</p>
+            </div>
+            <p class="stack">A web app you can install on your phone, built for homeowners first and installers second</p>
+          </div>
+          <ul class="qs" aria-label="The three questions SolarDoc answers">
+            <li><span class="ur" lang="ur">کیا میرا سسٹم ٹھیک ہے؟</span><span class="en">Is my system healthy?</span></li>
+            <li><span class="ur" lang="ur">کیا میں اسے صحیح استعمال کر رہا ہوں؟</span><span class="en">Am I using it right?</span></li>
+            <li><span class="ur" lang="ur">میں کتنے پیسے بچا رہا ہوں؟</span><span class="en">How much money am I saving?</span></li>
+          </ul>
+        </article>
 
-        <p class="allrepos"><a class="link" href="https://github.com/ranahanzalahn" target="_blank" rel="noopener noreferrer">See every repository on GitHub</a></p>
+        <!-- Security -->
+        <aside class="sec-note" id="security" aria-labelledby="sec-h">
+          <h3 id="sec-h">Security research</h3>
+          <div>
+            <p>I found security vulnerabilities in the web systems of a Lahore real-estate company and reported them to its team privately.</p>
+            <p>The details stay private, so you won't find them here or on my GitHub.</p>
+          </div>
+        </aside>
+
+        <!-- Smaller builds -->
+        <h3 class="small-head">Smaller builds</h3>
+        <ul class="builds">
+          <li><strong>Ultron</strong><span>Tracks your hands with the webcam and turns gestures into controls, drawn over the screen like a HUD.</span><span class="s">Python, MediaPipe</span></li>
+          <li><strong>WarEra tools</strong><span>A battle radar, an inventory API and trackers for the online strategy game WarEra.</span><span class="s">Ongoing</span></li>
+          <li><strong><a class="link" href="https://github.com/ranahanzalahn/real-estate-crm" target="_blank" rel="noopener noreferrer">Real Estate CRM</a></strong><span>Keeps properties, clients and deals for an agency in one desktop app.</span><span class="s">Python, CustomTkinter</span></li>
+          <li><strong><a class="link" href="https://github.com/ranahanzalahn/hostel-management-software" target="_blank" rel="noopener noreferrer">Hostel Management</a></strong><span>Students, room allocation, fees and complaints for a hostel.</span><span class="s">Python, ttkbootstrap</span></li>
+          <li><strong>Arduino and ESP32</strong><span>Microcontroller and hardware experiments.</span><span class="s">C, C++</span></li>
+        </ul>
+        <p class="all"><a class="link" href="https://github.com/ranahanzalahn" target="_blank" rel="noopener noreferrer">See all my repositories on GitHub</a></p>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="sec" id="about" aria-labelledby="about-h" style="padding-top:0">
+    <section class="sec" id="about" aria-labelledby="about-h">
       <div class="wrap">
-        <h2 id="about-h">About me</h2>
+        <h2 id="about-h">About</h2>
         <div class="about">
-          <div class="text">
-            <p class="big">I'm a pre-engineering student in my first year at Forman Christian College in Lahore, and I spend most of my time programming.</p>
-            <p>Most of my code is Python and JavaScript or TypeScript. When a project needs something else, I switch: Dart and Flutter for mobile apps, Solidity for a smart contract.</p>
-            <p>I've built a distributed computing platform and a messenger with automatic call translation. I also make smaller tools, and I use AI coding tools daily.</p>
-            <p>Away from the keyboard I'm a Gold Medalist Scout Leader, I attend MUNs, and I read a lot. I love playing games.</p>
+          <div class="body">
+            <p>I'm in my first year of pre-engineering at Forman Christian College in Lahore, and most of my free time goes into programming.</p>
+            <p>I like projects that touch the real world: calls between people who don't share a language, rooftop solar that's quietly losing money, the power and heat limits of a server room. I use AI coding tools every day.</p>
+            <p>Away from the keyboard I'm a Scout leader, I go to Model UN conferences, and I read a lot: fiction, sci-fi and self-help. I play a lot of games too.</p>
           </div>
           <dl class="facts">
-            <div><dt>Studying</dt><dd>Pre-Engineering, 1st year, Forman Christian College, Lahore</dd></div>
-            <div><dt>Doing</dt><dd>Developer and programmer</dd></div>
-            <div><dt>Speaks</dt><dd>English (fluent), Urdu (native), Spanish (beginner)</dd></div>
-            <div><dt>Plays</dt><dd>Games</dd></div>
-            <div><dt>Reads</dt><dd>Fiction, non-fiction, novels, sci-fi, self-help</dd></div>
+            <div><dt>Studying</dt><dd>Pre-engineering, Forman Christian College</dd></div>
+            <div><dt>Based in</dt><dd>Lahore, Pakistan</dd></div>
+            <div><dt>Speaks</dt><dd>Urdu, English, a little Spanish</dd></div>
+            <div><dt>Reads</dt><dd>Sci-fi, novels, non-fiction</dd></div>
           </dl>
         </div>
-      </div>
-    </section>
 
-    <!-- SKILLS -->
-    <section class="sec skills-wrap" id="skills" aria-labelledby="skills-h">
-      <div class="wrap">
-        <h2 id="skills-h">Skills</h2>
         <div class="skills">
-          <div>
-            <h3>Programming languages</h3>
-            <p>Python, JavaScript, TypeScript, C and C++. I've also used Dart, Go, Rust, Solidity, Luau and SQL in projects.</p>
-          </div>
-          <div>
-            <h3>Web</h3>
-            <p>HTML, CSS, React, Next.js, Node.js, Express, Flask and WordPress. Databases with Prisma, SQLite and Supabase.</p>
-          </div>
-          <div>
-            <h3>Apps</h3>
-            <p>Flutter for mobile, Tauri v2 and CustomTkinter for desktop, and Progressive Web Apps.</p>
-          </div>
-          <div>
-            <h3>AI and machine learning</h3>
-            <p>Machine learning foundations, ANN basics, LLM concepts, prompt engineering and data analysis with AI. APIs from Gemini (Google AI Studio), Groq, OpenRouter and Deepgram. MediaPipe for computer vision.</p>
-          </div>
-          <div>
-            <h3>Hardware</h3>
-            <p>Arduino and ESP32 microcontrollers.</p>
-          </div>
-          <div>
-            <h3>Coding tools</h3>
-            <p>Claude, Cursor, Cline, Roo Code, OpenCode, Continue.dev and Freebuff.</p>
-          </div>
-          <div>
-            <h3>Design and digital</h3>
-            <p>Graphic design and video editing in Canva, SEO with AI, and digital marketing.</p>
-          </div>
-          <div>
-            <h3>Other</h3>
-            <p>Public speaking, project planning and data visualization.</p>
-          </div>
+          <div><h3>Languages</h3><p>Python, JavaScript, TypeScript, C and C++ most days. I've also shipped Dart, Go, Rust, Solidity, Luau and SQL.</p></div>
+          <div><h3>Web and backend</h3><p>React, Next.js, Node.js, Express and Flask, with PostgreSQL, Supabase, SQLite and Prisma.</p></div>
+          <div><h3>Apps and 3D</h3><p>Flutter for mobile, Tauri and CustomTkinter for desktop, installable web apps, and Three.js.</p></div>
+          <div><h3>AI</h3><p>Speech and language APIs from Deepgram, Groq, Gemini and OpenRouter, and MediaPipe for computer vision.</p></div>
+          <div><h3>Hardware</h3><p>Arduino and ESP32.</p></div>
+          <div><h3>Beyond code</h3><p>Public speaking, design and video in Canva, and planning projects.</p></div>
         </div>
-      </div>
-    </section>
 
-    <!-- BEYOND CODE -->
-    <section class="sec" id="beyond" aria-labelledby="beyond-h">
-      <div class="wrap">
-        <h2 id="beyond-h">Beyond code</h2>
-
-        <h3 class="sub" style="margin-top:0">Honors</h3>
-        <ul class="patches">
-          <li class="patch gold"><strong>Gold Medalist</strong><span>Scout Leader</span></li>
-          <li class="patch forest"><strong>Senior Patrol Leader</strong><span>The Punjab School</span></li>
-          <li class="patch brick"><strong>Best Photography Award</strong><span>School</span></li>
-          <li class="patch teal"><strong>Excellent Performance</strong><span>Spellathon 2020, WWF</span></li>
-        </ul>
-
-        <div class="two" style="margin-top:4rem">
+        <div class="honors">
           <div>
-            <h3>Camps and conferences</h3>
-            <ul class="plain">
-              <li><b>Scout Training Camp</b><small>National Training Center Mansehra</small></li>
-              <li><b>IntraFormun</b><small>Model United Nations, attended</small></li>
+            <h3>Honors</h3>
+            <ul>
+              <li>Gold Medalist Scout Leader</li>
+              <li>Senior Patrol Leader, <span>The Punjab School</span></li>
+              <li>Best Photography Award, <span>school</span></li>
+              <li>Excellent Performance, <span>WWF Spellathon 2020</span></li>
             </ul>
           </div>
           <div>
-            <h3>Also took part in</h3>
-            <ul class="plain">
-              <li><b>Urdu Super Speller</b></li>
-              <li><b>ICATS</b></li>
-              <li><b>International Child Art Competition and Exhibition 2020-21</b></li>
-              <li><b>30th International Kangaroo Mathematics Contest 2020</b></li>
+            <h3>Camps and competitions</h3>
+            <ul>
+              <li>Scout Training Camp, <span>National Training Center, Mansehra</span></li>
+              <li>IntraFormun, <span>Model United Nations</span></li>
+              <li>International Kangaroo Mathematics Contest, <span>2020</span></li>
+              <li>International Child Art Competition, <span>2020–21</span></li>
+              <li>Urdu Super Speller and ICATS</li>
             </ul>
           </div>
         </div>
-
-        <div class="two" style="margin-top:4rem">
-          <div>
-            <h3>Games</h3>
-            <p>I love playing games.</p>
-          </div>
-          <div>
-            <h3>Books</h3>
-            <p>I read fiction, non-fiction, novels, sci-fi and self-help.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="sec contact on-dark" id="contact" aria-labelledby="contact-h">
-      <div class="wrap">
-        <h2 id="contact-h">Get in touch</h2>
-        <p class="ask">If you want to work together, or talk about anything on this page, write to me.</p>
-        <a class="email" href="mailto:ranahanzalahn@gmail.com">ranahanzalahn@gmail.com</a>
-        <dl class="details">
-          <div><dt>Phone</dt><dd><a class="link" href="tel:+923085697482">+92 308 5697482</a></dd></div>
-          <div><dt>GitHub</dt><dd><a class="link" href="https://github.com/ranahanzalahn" target="_blank" rel="noopener noreferrer">github.com/ranahanzalahn</a></dd></div>
-          <div><dt>Based in</dt><dd>Lahore, Pakistan</dd></div>
-        </dl>
       </div>
     </section>
   </main>
 
-  <footer class="on-dark">
-    <div class="wrap">&copy; 2026 Rana Hanzalah Nadeem. Hosted on GitHub Pages.</div>
-  </footer>
+  <section class="dark" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact">
+      <h2 id="contact-h">Get in touch</h2>
+      <p class="lead">Want to work together, try RACKZERO, or talk about anything here? Write to me.</p>
+      <a class="mail" href="mailto:ranahanzalahn@gmail.com">ranahanzalahn@gmail.com</a>
+      <dl class="reach">
+        <div><dt>Phone</dt><dd><a class="link" href="tel:+923085697482">+92 308 5697482</a></dd></div>
+        <div><dt>GitHub</dt><dd><a class="link" href="https://github.com/ranahanzalahn" target="_blank" rel="noopener noreferrer">ranahanzalahn</a></dd></div>
+        <div><dt>Based in</dt><dd>Lahore, Pakistan</dd></div>
+      </dl>
+      <footer>
+        <span>© 2026 Rana Hanzalah Nadeem</span>
+        <a class="link" href="#top">Back to top</a>
+      </footer>
+    </div>
+  </section>
 
   <script>
-    // Contour lines behind the hero (a nod to the topographic maps used in scouting)
+    // The hero call: each Urdu line arrives word by word (Nastaliq letters join,
+    // so words are the smallest safe unit), then its English translation follows.
     (function () {
-      var svg = document.getElementById('topo');
-      if (!svg) return;
-      var NS = 'http://www.w3.org/2000/svg', cx = 640, cy = 330, levels = 11, pts = 120;
-      for (var l = 0; l < levels; l++) {
-        var base = 40 + l * 46, d = '';
-        for (var i = 0; i <= pts; i++) {
-          var a = i / pts * Math.PI * 2;
-          var wob = 1 + 0.16 * Math.sin(2 * a + l * 0.55) + 0.09 * Math.sin(3 * a - l * 0.8 + 1.3) + 0.05 * Math.sin(5 * a + l * 1.1);
-          var r = base * wob * (1 + l * 0.018);
-          var x = cx + Math.cos(a) * r * 1.25, y = cy + Math.sin(a) * r * 0.9;
-          d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
-        }
-        var p = document.createElementNS(NS, 'path');
-        p.setAttribute('d', d + 'Z');
-        svg.appendChild(p);
-      }
-    })();
+      var lines = [
+        ['السلام علیکم، آپ کیسے ہیں؟', 'Hello, how are you?'],
+        ['میں لاہور سے بات کر رہا ہوں۔', "I'm calling from Lahore."],
+        ['یہ ترجمہ کال کے دوران ہی ہو رہا ہے۔', 'This is being translated during the call.']
+      ];
+      var ur = document.getElementById('call-ur');
+      var en = document.getElementById('call-en');
+      if (!ur || !en) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-    // Local time in Lahore
-    (function () {
-      var line = document.getElementById('clock-line');
-      var out = document.getElementById('clock');
-      if (!line || !out) return;
-      function tick() {
-        try {
-          out.textContent = new Intl.DateTimeFormat('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Karachi' })
-            .format(new Date()).toLowerCase();
-          line.hidden = false;
-        } catch (e) {}
+      function play(i) {
+        if (i >= lines.length) return;
+        var words = lines[i][0].split(' ');
+        var n = 0;
+        ur.textContent = '';
+        en.classList.add('wait');
+        en.textContent = lines[i][1];
+        var t = setInterval(function () {
+          n++;
+          ur.textContent = words.slice(0, n).join(' ');
+          if (n >= words.length) {
+            clearInterval(t);
+            setTimeout(function () { en.classList.remove('wait'); }, 450);
+            setTimeout(function () { play(i + 1); }, 3200);
+          }
+        }, 260);
       }
-      tick();
-      setInterval(tick, 30000);
+      setTimeout(function () { play(0); }, 700);
     })();
   </script>
 </body>
